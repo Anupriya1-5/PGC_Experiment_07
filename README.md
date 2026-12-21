@@ -1,8 +1,5 @@
 # Experiment 7 — Profiling and GPU Utilization
 
-**Repository:** [Parth-Karpe/PGC_Experiment_7](https://github.com/Parth-Karpe/PGC_Experiment_7)  
-**Working directory:** `Experiment7/`
-
 ## Objective
 Compare a sequential CUDA workload with an implementation that overlaps host/device transfers and GPU computation. The optimized implementation uses pinned host memory, two CUDA streams, double buffering, CUDA events, and non-blocking transfers.
 
